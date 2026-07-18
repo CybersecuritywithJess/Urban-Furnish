@@ -8,7 +8,7 @@ $featured = getProducts($pdo, '', '', '');
         <h1>Harmony in Every Detail.</h1>
         <p>Discover furniture designed with intentionality, blending premium natural materials with modern digital precision for your contemporary sanctuary.</p>
         <div class="hero-actions">
-            <a class="button" href="shop.php?category=Living">Explore Living</a>
+            <a class="button" href="shop.php?category=Living Room">Explore Living</a>
             <a class="button button-outline" href="shop.php?category=Bedroom">View Lookbook</a>
         </div>
     </div>
@@ -23,8 +23,8 @@ $featured = getProducts($pdo, '', '', '');
         </div>
     </div>
     <div class="collection-grid">
-        <a class="collection-card" href="shop.php?category=Living">
-            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80');"></div>
+        <a class="collection-card" href="shop.php?category=Living Room">
+            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
             <div class="collection-copy">
                 <span>Minimalist Living</span>
                 <strong>Streamlined silhouettes for a clutter-free sanctuary.</strong>
@@ -32,15 +32,15 @@ $featured = getProducts($pdo, '', '', '');
             </div>
         </a>
         <a class="collection-card collection-card-dark" href="shop.php?category=Office">
-            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80');"></div>
+            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
             <div class="collection-copy">
                 <span>Office Essentials</span>
                 <strong>Refined productivity tools.</strong>
                 <span class="collection-link">Shop Collection →</span>
             </div>
         </a>
-        <a class="collection-card" href="shop.php?category=Dining">
-            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80');"></div>
+        <a class="collection-card" href="shop.php?category=Dining Room">
+            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
             <div class="collection-copy">
                 <span>Dining Rituals</span>
                 <strong>Quiet tables for meaningful meals.</strong>
@@ -48,7 +48,7 @@ $featured = getProducts($pdo, '', '', '');
             </div>
         </a>
         <a class="collection-card" href="shop.php?category=Bedroom">
-            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80');"></div>
+            <div class="collection-image" style="background-image:url('https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
             <div class="collection-copy">
                 <span>Bedroom Sanctuaries</span>
                 <strong>Soft palettes and restful materials.</strong>
@@ -94,7 +94,7 @@ $featured = getProducts($pdo, '', '', '');
             </ul>
             <a class="button button-outline" href="about.php">Read Our Story</a>
         </div>
-        <div class="philosophy-image" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="philosophy-image" style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
     </div>
 </section>
 

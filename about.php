@@ -7,7 +7,7 @@ require_once 'header.php';
         <h1>Quiet luxury, crafted for modern living.</h1>
         <p>We create furniture that feels timeless, comfortable, and beautifully composed for the everyday home.</p>
     </div>
-    <div class="about-hero-image" style="background-image:url('https://images.unsplash.com/photo-1472220625704-91e1462799b2?auto=format&fit=crop&w=1200&q=80');"></div>
+    <div class="about-hero-image" style="background-image:url('https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1200&h=800&q=80');"></div>
 </section>
 
 <section class="section about-grid">

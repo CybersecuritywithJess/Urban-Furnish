@@ -19,9 +19,9 @@ $related = getProducts($pdo, '', $product['category'], '');
             <div class="product-main-image" style="background-image:url('<?= sanitize($product['image_url']) ?>');"></div>
             <div class="product-thumbs">
                 <div class="thumb" style="background-image:url('<?= sanitize($product['image_url']) ?>');"></div>
-                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1472220625704-91e1462799b2?auto=format&fit=crop&w=800&q=80');"></div>
-                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80');"></div>
-                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1495433324511-bf8e92934d90?auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&h=600&q=80');"></div>
+                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=800&h=600&q=80');"></div>
+                <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&h=600&q=80');"></div>
             </div>
         </div>
         <div class="product-info">

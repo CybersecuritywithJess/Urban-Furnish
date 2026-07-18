@@ -5,7 +5,6 @@ if (session_status() === PHP_SESSION_NONE) {
 require_once __DIR__ . '/functions.php';
 
 $currentPage = basename($_SERVER['PHP_SELF']);
-$categories = ['Living', 'Bedroom', 'Dining', 'Office', 'About'];
 $cartCount = array_sum($_SESSION['cart'] ?? []);
 ?>
 <!DOCTYPE html>
